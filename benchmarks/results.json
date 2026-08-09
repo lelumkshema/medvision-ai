@@ -1,0 +1,36 @@
+{
+  "MedConvNet (ConvNeXt-Hybrid)": {
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 1.0,
+    "f1_score": 1.0,
+    "roc_auc": 1.0,
+    "latency_ms": 78.74,
+    "confusion_matrix": {
+      "TN": 11,
+      "FP": 0,
+      "FN": 0,
+      "TP": 9
+    },
+    "training_time_sec": 84.14
+  },
+  "MedVisionTransformer (ViT-Tiny)": {
+    "accuracy": 0.45,
+    "precision": 0.45,
+    "recall": 1.0,
+    "sensitivity": 1.0,
+    "specificity": 0.0,
+    "f1_score": 0.6207,
+    "roc_auc": 1.0,
+    "latency_ms": 26.67,
+    "confusion_matrix": {
+      "TN": 0,
+      "FP": 11,
+      "FN": 0,
+      "TP": 9
+    },
+    "training_time_sec": 23.34
+  }
+}
